@@ -1,3 +1,5 @@
+> Not implemented yet.
+
 ## The Color Magic System
 
 In Last Man Standing's magic system, there are two main categories and
