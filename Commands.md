@@ -9,7 +9,12 @@ The vi keys govern movement, like so:
     b j m
 </pre>
 
+Hold down shift on any of the cardinal directions to run that way. Running moves you in that direction until you hit a wall, not revealing any of the map that you pass in doing so, and giving enemies half the turns you get. Running takes double hunger, however.
+
 *Note*: the <kbd>.</kbd> key means "stay in place".
+
+## Mouse
+Right-click on a map cell or enemy to identify it, scroll the message log to see older or newer messages.
 
 ## Actions
 
@@ -19,15 +24,18 @@ Command | Action
 <kbd>.</kbd> | Rest
 <kbd>;</kbd> | Auto-rest\*
 <kbd>i</kbd> | Open inventory
-<kbd>f</kbd> | Shoot at closest hostile
+<kbd>f</kbd> | Shoot at hostile
 
 \* The auto-rest action works exactly as if you continued to press rest over and over, except that you become hungary less quickly.
+
+## Firing
+To select an enemy, type the number overlaying them.
 
 ## Inventory
 
 Command | Action
 --- | ---
-<kbd>w</kbd> | Equip, wield, wear, eat, or quaff
+<kbd>Enter</kbd> | Equip, wield, wear, eat, or quaff
 <kbd>d</kbd> | Drop
-<kbd>t</kbd> | Dequip, unwield, take off
+<kbd>Escape</kbd> | Dequip, unwield, take off
 <kbd>i</kbd> | Close inventory
